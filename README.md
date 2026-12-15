@@ -73,7 +73,7 @@ I'm a Computer Science (AI/ML) undergraduate from Kolkata, India, who learns by 
 
 #### 🚀 Currently Working On
 
-- 🎓 &nbsp;Preparing a graduate-school application portfolio — **TU Wien**, target Winter 2028
+- 🎓 &nbsp;Preparing a graduate-school application portfolio — **Euorope Universities**, target Winter 2028
 - 🧭 &nbsp;**Studytra** — a study-abroad planning platform for students
 - 💰 &nbsp;**EverBond Wealth** — a couple's financial planning web app
 - 🧠 &nbsp;**NeuralCode** — a privacy-first, local-LLM code translator
