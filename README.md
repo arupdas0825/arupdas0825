@@ -319,8 +319,8 @@ I'm a Computer Science (AI/ML) undergraduate from Kolkata, India, who learns by 
   <br/>
 
   <p align="center">
-    <i>"Your time is limited, so don't waste it living someone else's life." </i><br/>
-    <b>— Steve Jobs</b>
+    <i>"I’d rather outgrow my plans than shrink the life I want to fit them." </i><br/>
+    <b>— Arup Das</b>
   </p>
 
   <br/>
